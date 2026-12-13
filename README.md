@@ -16,7 +16,7 @@
 
 **Work for clients**
 
-- [CBD Portal](https://portal.cbdpnl.com.au): timesheets, approvals and pay rules for a labour-hire company, and the same code at two more. [How it was built](https://aminehammou.vercel.app/work/workforce-portal.html)
+- [CBD Portal](https://portal.cbdpnl.com.au): timesheets, approvals and pay rules for a labour-hire company. [How it was built](https://aminehammou.vercel.app/work/workforce-portal.html)
 - [Venture Command](https://venturecommand.com.au): one screen for a founder with a portfolio of companies. [How it was built](https://aminehammou.vercel.app/work/command-centre.html)
 - [Uways](https://uwaisalqarni.com): a Quran school that ran on paper, now in Arabic on parents' phones. [How it was built](https://aminehammou.vercel.app/work/school-platform.html)
 

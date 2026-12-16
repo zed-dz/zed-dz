@@ -9,7 +9,7 @@
 
 No degree, no agency, no fluff. I write the brief, build the thing, test it on a real phone, and explain it in plain English.
 
-**[aminehammou.dev](https://aminehammou.dev)** · [Blog](https://aminehammou.dev/blog.html) · [The Misfit Way letters](https://misfitway.substack.com) · [LinkedIn](https://www.linkedin.com/in/amine-hammou/)
+**[aminehammou.dev](https://aminehammou.dev)** · [Blog](https://aminehammou.dev/blog) · [The Misfit Way letters](https://misfitway.substack.com) · [LinkedIn](https://www.linkedin.com/in/amine-hammou/)
 
 ### Free tools
 
